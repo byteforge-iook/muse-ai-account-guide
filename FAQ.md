@@ -8,7 +8,7 @@
 1. 先检查邮箱的「垃圾邮件 / 推广邮件」分类；
 2. 避免使用容易被上游拦截的临时邮箱或小众域名邮箱，优先使用主流海外邮箱（如 Gmail / Outlook）；
 3. 若短时间点击发送次数过多触发限频，建议间隔 15～30 分钟更换干净节点重试。
-- 详细排查步骤见：[Muse 注册收不到验证码解决指南](https://aihaogui.com/guides/muse-register-otp)。
+- 详细排查步骤见：[Muse 注册收不到验证码解决指南](https://aihaogui.com/guides/muse-register-otp?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=faq)。
 
 ### Q2：Muse 邀请助力显示完成，但额度没到账？
 常见原因有三种：
@@ -21,10 +21,10 @@
 
 ### Q4：除了 Muse，ChatGPT Plus 订阅或 OpenAI 接码失败怎么排查？
 ChatGPT 支付被拒（Payment Declined）通常和发卡行风控、账单地址不匹配、节点纯净度有关；OpenAI / Codex 短信验证失败则多半是因为使用了被拉黑的虚拟号段。
-- 更多相关排查文档已汇总在 [AI号柜教程中心](https://aihaogui.com/guides)。
+- 更多相关排查文档已汇总在 [AI号柜教程中心](https://aihaogui.com/guides?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=faq)。
 
 ### Q5：2FA（两步验证）验证码怎么方便管理？
-配置 Gmail、OpenAI 或其他海外账号的 2FA 时，务必妥善保存初始密钥（Secret Key），防止换手机丢失验证器。平时调试或临时获取 TOTP 验证码时，也可使用在线工具页（如 [AI号柜 2FA 工具](https://aihaogui.com/2fa)）辅助核对。
+配置 Gmail、OpenAI 或其他海外账号的 2FA 时，务必妥善保存初始密钥（Secret Key），防止换手机丢失验证器。平时调试或临时获取 TOTP 验证码时，也可使用在线工具页（如 [AI号柜 2FA 工具](https://aihaogui.com/2fa?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=faq)）辅助核对。
 
 ---
 

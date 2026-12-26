@@ -14,8 +14,8 @@
 4. **保留登录凭证与恢复信息**：完成邮箱变更与安全确认后，及时备份关键登录信息。
 
 关于改绑细节与防封注意事项，可对照阅读：
-- [Muse 改绑邮箱操作指南](https://aihaogui.com/guides/muse-change-email)
-- [Muse 账号安全与防封建议](https://aihaogui.com/guides/muse-account-safety)
+- [Muse 改绑邮箱操作指南](https://aihaogui.com/guides/muse-change-email?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=muse-doc)
+- [Muse 账号安全与防封建议](https://aihaogui.com/guides/muse-account-safety?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=muse-doc)
 
 ---
 
@@ -33,7 +33,7 @@
 - **风控静默失败**：同一 IP / 设备短时间内重复助力多个账号，容易出现“显示成功但未计入”的情况。
 
 ### 3. 助力入口与规则速查
-- 如需查看当前最新的助力规则与邀请入口，可直接访问 [Muse 邀请助力说明页](https://aihaogui.com/muse/invite)。
+- 如需查看当前最新的助力规则与邀请入口，可直接访问 [Muse 邀请助力说明页](https://aihaogui.com/muse/invite?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=muse-doc)。
 
 ---
 
@@ -41,7 +41,7 @@
 
 - **先测后用**：大任务或批量生成前，先用小样本测试一次消耗的 Token 量，心中有数再放量。
 - **区分有效期限**：留意活动赠送额度与基础额度的过期时间，优先消耗临期额度。
-- 详细机制可参考 [Muse Token 说明文档](https://aihaogui.com/guides/muse-token)。
+- 详细机制可参考 [Muse Token 说明文档](https://aihaogui.com/guides/muse-token?utm_source=github&utm_medium=guide&utm_campaign=muse-ai-account-guide&utm_content=muse-doc)。
 
 ---
 
